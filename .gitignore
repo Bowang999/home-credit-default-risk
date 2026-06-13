@@ -1,0 +1,24 @@
+# 原始数据（太大且有 Kaggle 版权，不上传）
+credit_risk_project/data/
+
+# 大型中间文件
+credit_risk_project/outputs/*.parquet
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# 临时调试脚本
+credit_risk_project/_test_nb02.py
+credit_risk_project/_validate.py
+
+# 环境
+.env
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/

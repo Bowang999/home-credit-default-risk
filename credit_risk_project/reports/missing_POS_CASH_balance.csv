@@ -1,0 +1,9 @@
+column,missing_count,missing_pct,dtype
+CNT_INSTALMENT,26071,0.26,float64
+CNT_INSTALMENT_FUTURE,26087,0.26,float64
+SK_ID_PREV,0,0.0,int64
+SK_ID_CURR,0,0.0,int64
+MONTHS_BALANCE,0,0.0,int64
+NAME_CONTRACT_STATUS,0,0.0,object
+SK_DPD,0,0.0,int64
+SK_DPD_DEF,0,0.0,int64

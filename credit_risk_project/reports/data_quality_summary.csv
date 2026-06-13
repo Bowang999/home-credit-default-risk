@@ -1,0 +1,9 @@
+table_name,row_count,column_count,missing_count,missing_pct,duplicate_count,memory_mb
+application_train,307511,140,9808318,22.78,0,554.17
+application_test,48744,121,1404419,23.81,0,79.69
+bureau,1716428,17,3939947,13.5,0,472.82
+bureau_balance,27299925,3,0,0.0,0,1718.33
+previous_application,1670214,37,11109336,17.98,0,1703.01
+POS_CASH_balance,10001358,8,52158,0.07,0,1060.95
+installments_payments,13605401,8,5810,0.01,0,830.41
+credit_card_balance,3840312,23,5877356,6.65,0,846.39
