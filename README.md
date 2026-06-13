@@ -1,7 +1,6 @@
 # 消费金融违约预测与风险策略优化系统
 
-模拟蚂蚁集团、京东科技等消费金融公司的端到端风控建模全流程。  
-基于 [Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk/data) 数据集独立完成，覆盖数据处理、特征工程、模型训练、可解释性分析与风险策略设计。
+基于 [Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk/data) 数据集完成，覆盖数据处理、特征工程、模型训练、可解释性分析与风险策略设计。
 
 ---
 
